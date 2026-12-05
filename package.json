@@ -1,0 +1,37 @@
+{
+  "author": {
+    "name": "Jim Manton"
+  },
+  "version": "0.0.1",
+  "bundleDependencies": [],
+  "dependencies": {
+    "log4js": "^6.9.1",
+    "log4js-tagline": "^5.5.1",
+    "winston": "3.19.0"
+  },
+  "devDependencies": {
+  },
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "logging",
+    "log",
+    "log4js",
+    "log4js-tagline",
+    "winston",
+    "appenders"
+  ],
+  "homepage": "https://github.com/jman717/log-hub",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jman717/log-hub.git"
+  },
+  "deprecated": false,
+  "description": "log4js + tagline",
+  "email": "jrman@risebroadband.net",
+  "license": "ISC",
+  "main": "app.js",
+  "name": "log-hub",
+  "start": "node app.js"
+}
