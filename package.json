@@ -1,19 +1,7 @@
 {
-  "author": {
-    "name": "Jim Manton"
-  },
+  "name": "log-hub",
   "version": "0.0.1",
-  "bundleDependencies": [],
-  "dependencies": {
-    "log4js": "^6.9.1",
-    "log4js-tagline": "^5.5.1",
-    "winston": "3.19.0"
-  },
-  "devDependencies": {
-  },
-  "scripts": {
-    "start": "node app.js"
-  },
+  "description": "log4js + tagline",
   "keywords": [
     "logging",
     "log",
@@ -23,15 +11,27 @@
     "appenders"
   ],
   "homepage": "https://github.com/jman717/log-hub",
+  "bugs": {
+    "url": "https://github.com/jman717/log-hub/issues"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jman717/log-hub.git"
   },
-  "deprecated": false,
-  "description": "log4js + tagline",
-  "email": "jrman@risebroadband.net",
   "license": "ISC",
+  "author": "Jim Manton",
+  "type": "commonjs",
   "main": "app.js",
-  "name": "log-hub",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "log4js": "^6.9.1",
+    "log4js-tagline": "^5.5.1",
+    "winston": "3.19.0"
+  },
+  "bundleDependencies": [],
+  "deprecated": false,
+  "email": "jrman@risebroadband.net",
   "start": "node app.js"
 }
